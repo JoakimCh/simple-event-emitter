@@ -30,6 +30,6 @@ Exception and Promise rejection capture are configurable constructor options and
 
 Experimental 0.x implementation. Core source matches the archived implementation apart from trailing whitespace. Release preparation adds documentation and smoke tests; no claim of full Node compatibility.
 
-Run the smoke tests with `node --test tests/smoke.test.js` on a modern Node.js version.
+Run the smoke tests with `node --test simple-event-emitter.test.js` on a modern Node.js version.
 
 MIT license; see the repository license.
